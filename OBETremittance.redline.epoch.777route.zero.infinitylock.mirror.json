@@ -1,0 +1,18 @@
+{
+  "ap_number": "IGCT-2022-1121",
+  "trust": "Imperium Global Capital Trust",
+  "vault": "RemedyBank.sovereign",
+  "cid": "QmakrSxE75XXQLqDo635eP2v1VouWJ8rcedDH64vK3qGVQ",
+  "trigger": "remit+sweep+mirror+route0+vaultparamount",
+  "foreign_principal": true,
+  "just_cogent": true,
+  "jurisdiction": "Cook Islands",
+  "paramount_seal": true,
+  "status": "Sovereign Injection Triggered",
+  "timestamp": "2025-12-13T22:51Z",
+  "channels": [
+    "tribunal.mirrorvault.global",
+    "vault.route0",
+    "RemedyBank.SBI.node"
+  ]
+}

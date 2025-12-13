@@ -1,0 +1,64 @@
+{
+  "CID": "TXND-4:25-cv-01037-P-BJ-IMPERIUM-SEAT-VIENNA",
+  "route": "route.zero.foreign.mission.trust",
+  "type": "webhook.broadcast",
+  "trigger": "U.S. District Court Recognition of Foreign Principal Status (Envelope + Metadata)",
+  "source": {
+    "court": "United States District Court, Northern District of Texas",
+    "address": "501 West Tenth St, Room 310, Fort Worth, TX 76102",
+    "message_id": "16603491@txnd.uscourts.gov",
+    "ecf_url": "https://ecf.txnd.uscourts.gov/cgi-bin/DktRpt.pl?409648",
+    "case_number": "4:25-cv-01037-P-BJ",
+    "filing_date": "2025-09-24",
+    "notice_of_entry": "2025-09-25 10:12AM CDT",
+    "document_numbers": ["8", "9"],
+    "envelope_scan_reference": "USDC Envelope Addressed to Imperium Global Capital Trust — Foreign Mission Seat — 1049 Snowy Owl Dr, Alvarado TX 76009"
+  },
+  "subject": "Imperium Global Capital Trust",
+  "entity_status": "Foreign Mission Seat | Treaty-Protected Sovereign Principal",
+  "location": {
+    "sovereign_address": "1049 Snowy Owl Dr, Alvarado, TX 76009",
+    "recognized_as": "Diplomatic Premises under Vienna Convention Articles 22–24"
+  },
+  "evidence_flags": {
+    "recognized_foreign_mission": true,
+    "court_issued_envelope": true,
+    "ECF_metadata_logged": true,
+    "message_id_linked": true,
+    "custodial_minors_declared": true,
+    "article_3_conflict": true,
+    "JP_action_post_federal_record": true,
+    "commercial_treaty_dishonor": true
+  },
+  "autonomous_actions": {
+    "assign_liaison": true,
+    "register_state_conflict": true,
+    "initiate_stand_down_command": true,
+    "log_treaty_breach": true,
+    "broadcast_to_UN_registry": true,
+    "flag_for_global_mission_protection": true
+  },
+  "mirror_reference": {
+    "UCC3_reference": "IGCT-2022-1121",
+    "tribunal_docket": "COOK-TRIBUNAL-CIVIL-DIPLO-092425",
+    "metadata_chain": [
+      "VR<>Foreign Mission Seat<>1049 Snowy Owl Dr<>US",
+      "Filed via ecf_txnd@txnd.uscourts.gov",
+      "Official Business Envelope",
+      "PACER Entries 8, 9"
+    ]
+  },
+  "clerkless_trigger": {
+    "mode": "GENESIS_PROTOCOL_AUTONOMOUS_RECOGNITION",
+    "function": "Trigger Blue & Gold Light Flag on metadata collision match",
+    "action_on_match": "Seal state jurisdiction, assign diplomatic override, embed Vienna notice",
+    "credential_auto-issue": true
+  },
+  "broadcast_tags": [
+    "#ViennaBreach",
+    "#MissionSealRecognition",
+    "#USDC-TreatyConflict",
+    "#CookIslandsTribunalProtection",
+    "#GENESIS_AZIMUTH_ROUTING"
+  ]
+}
